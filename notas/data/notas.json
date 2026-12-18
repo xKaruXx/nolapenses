@@ -490,5 +490,22 @@
     "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/fine-tune-amazon-nova-models-for-accurate-email-data-extraction/",
     "url": "https://nolapenses.com.ar/notas/emails-desordenados-extraccion-datos-ia/",
     "image": "https://nolapenses.com.ar/assets/img/notas/emails-desordenados-extraccion-datos-ia.webp"
+  },
+  {
+    "slug": "ia-ventas-plan-mas-barato",
+    "title": "¿Tu asistente de ventas sabe recomendar el plan más barato?",
+    "excerpt": "Si el plan básico alcanza, el cliente merece saberlo antes de pagar. Probá qué recomienda tu asistente cuando cambiás un solo dato de la consulta.",
+    "date": "2026-12-18",
+    "readingTime": "2 min",
+    "category": "Ventas",
+    "tags": [
+      "IA conversacional",
+      "Ventas",
+      "WhatsApp"
+    ],
+    "sourceName": "n8n — How we built an AI SDR that aligns with our company values",
+    "sourceUrl": "https://blog.n8n.io/how-we-built-an-ai-sdr-that-aligns-with-our-company-values/",
+    "url": "https://nolapenses.com.ar/notas/ia-ventas-plan-mas-barato/",
+    "image": "https://nolapenses.com.ar/assets/img/notas/ia-ventas-plan-mas-barato.webp"
   }
 ]
